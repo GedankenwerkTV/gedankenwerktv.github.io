@@ -10,6 +10,61 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			.blogseite h1,
+			.beitrag h2 {
+				color: #E8B923 !important;
+			}
+			.blogseite .image.main {
+				margin: 0 0 1.6em 0 !important;
+				max-width: 100% !important;
+			}
+			.blogseite .image.main img {
+				width: 100%;
+				height: auto;
+				display: block;
+			}
+			.beitrag {
+				background: #171717;
+				border: 1px solid rgba(232, 185, 35, 0.35);
+				border-radius: 8px;
+				padding: 1.5em 1.5em 1.35em;
+				margin: 0 0 1.4em 0;
+			}
+			.beitrag .kennzeichen {
+				display: inline-block;
+				margin: 0 0 0.55em 0;
+				color: #CC9A52 !important;
+				font-size: 0.78em;
+				letter-spacing: 0.08em;
+				text-transform: uppercase;
+			}
+			.beitrag h2 {
+				margin: 0 0 0.5em 0;
+				font-size: 1.45em;
+				line-height: 1.25;
+			}
+			.beitrag p {
+				margin-bottom: 0.8em;
+			}
+			.artikelknopf {
+				display: inline-block;
+				margin-top: 0.4em;
+				padding: 0.7em 1.15em;
+				background: #E8B923;
+				color: #1a1408 !important;
+				border: 0 !important;
+				border-bottom: 0 !important;
+				border-radius: 6px;
+				font-weight: 700;
+				text-decoration: none !important;
+				line-height: 1.3;
+			}
+			.artikelknopf:hover {
+				background: #f3d78a;
+				color: #1a1408 !important;
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -22,66 +77,67 @@
 
 							<!-- Header -->
 								<header id="header">
-									<a href="Blog.html" class="logo"><strong>GedankenwerkTV/Blog</strong></a>
-									<ul class="icons">
-										<li><a href="https://x.com/Gedankenwerktv" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="https://www.facebook.com/share/1BKo78M2Ra/" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="https://www.tiktok.com/@gedankenwerktv?_r=1&_t=ZN-95VeKI4lvqI" class="icon brands fa-tiktok"><span class="label">TikTok</span></a></li>
-										<li><a href="https://www.instagram.com/gedankenwerktv?igsh=Zmd1amFrZmpwYjQ4" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="https://www.youtube.com/@GedankenwerkTV" class="icon brands fa-youtube"><span class="label">Youtube</span></a></li>
-									</ul>
-								</header>
+	<div class="kopfzeile">
+		<a href="index.html" class="logo"><strong>GedankenwerkTV/Blog</strong></a>
+		<a href="Dieses-Projekt-unterstützen.html" class="projekt-link">Dieses Projekt unterstützen</a>
+	</div>
+</header>
+<!-- Laufendes Kanal-Banner -->
+<div class="channel-banner">
+	<div class="channel-track">
+		<div class="channel-group">
+			<a href="https://www.youtube.com/@GedankenwerkTV" target="_blank" class="channel-item youtube"><i class="icon brands fa-youtube"></i> YouTube</a>
+			<a href="https://www.tiktok.com/@gedankenwerktv" target="_blank" class="channel-item tiktok"><i class="icon brands fa-tiktok"></i> TikTok</a>
+			<a href="https://x.com/Gedankenwerktv" target="_blank" class="channel-item twitter"><i class="icon brands fa-twitter"></i> X</a>
+			<a href="https://www.instagram.com/gedankenwerktv" target="_blank" class="channel-item instagram"><i class="icon brands fa-instagram"></i> Instagram</a>
+			<a href="https://www.facebook.com/share/1BKo78M2Ra/" target="_blank" class="channel-item facebook"><i class="icon brands fa-facebook-f"></i> Facebook</a>
+		</div>
+	</div>
+</div>
+
 
 							<!-- Content -->
-								<section>
+								<section class="blogseite">
 									<header class="main">
 										<h1>Gedanken aus der Werkstatt</h1>
 									</header>
 
-									<span class="image main" style="max-width: 80%; margin: 0 0 1.5em 1.5em;"><img src="images/blog.jpg" alt="" /></span>
-									
-									<hr class="major" />
+									<span class="image main"><img src="images/blog.jpg" alt="" /></span>
 
-									<h2>Die große Strompreisabzocke - Warum ist der Strom in Deutschland so teuer?</h2>
-									<p>13.04.2026</p>
-									<p>Wind und Sonne sollen Strom günstig machen – doch warum wird er dennoch immer teurer?<br>
-									Ein Blick hinter die Kulissen des Merit-Order-Prinzips und politischen Entscheidungen zeigt, wie der Verlust von herkömmlichen Energiequellen zu hohen Preisen für uns alle führt.</p>
-									<a href="Die-große-Strompreisabzocke.html" class="button">Hier geht`s zum Artikel</a>
-									
-									<hr class="major" />
+									<article class="beitrag">
+										<p class="kennzeichen">13.04.2026</p>
+										<h2>Die große Strompreisabzocke – Warum ist der Strom in Deutschland so teuer?</h2>
+										<p>Wind und Sonne sollen Strom günstig machen – doch warum wird er dennoch immer teurer? Ein Blick hinter die Kulissen des Merit-Order-Prinzips und politischer Entscheidungen zeigt, wie der Verlust herkömmlicher Energiequellen zu hohen Preisen für uns alle führt.</p>
+										<a href="Die-große-Strompreisabzocke.html" class="artikelknopf">Zum Artikel</a>
+									</article>
 
-									<h2>Wissen ist Macht</h2>
-									<p>27.03.2026</p>
-									<p>Wissen als Schlüssel zur echten Macht?<br>
-									Durch Bildung und die bewusste Anhäufung echten Wissens können Sie ihr wahres Potential entfalten und ihr Leben drastisch verbessern – mehr erfahren sie im folgenden Artikel.</p>
-									<a href="wissen-ist-macht.html" class="button">Hier geht`s zum Artikel</a>
+									<article class="beitrag">
+										<p class="kennzeichen">27.03.2026</p>
+										<h2>Wissen ist Macht</h2>
+										<p>Wissen als Schlüssel zur echten Macht? Durch Bildung und die bewusste Anhäufung echten Wissens können Sie ihr wahres Potential entfalten und ihr Leben drastisch verbessern – mehr erfahren Sie im folgenden Artikel.</p>
+										<a href="wissen-ist-macht.html" class="artikelknopf">Zum Artikel</a>
+									</article>
 
-									<hr class="major" />
+									<article class="beitrag">
+										<p class="kennzeichen">21.03.2026</p>
+										<h2>Spritpreis-Europameister Deutschland</h2>
+										<p>Warum ist es in Deutschland so teuer? In keinem anderen Land in der EU sind die Preise für Treibstoff so stark gestiegen wie in Deutschland. Was dahinter steckt, erfahren Sie im folgenden Artikel.</p>
+										<a href="Spritpreis-Europameister-Deutschland.html" class="artikelknopf">Zum Artikel</a>
+									</article>
 
-									<h2>Spritpreis-Europameister Deutschland</h2>
-									<p>21.03.2026</p>
-									<p>Warum ist es in Deutschland so teuer?<br>
-									In keinem anderen Land in der EU sind die Preise für Treibstoff so stark gestiegen wie in Deutschland. Was dahinter steckt erfahren sie im folgenden Artikel.</p>
-									<a href="Spritpreis-Europameister-Deutschland.html" class="button">Hier geht`s zum Artikel</a>
-									
-									<hr class="major" />
+									<article class="beitrag">
+										<p class="kennzeichen">01.02.2026</p>
+										<h2>Medien – Nützlicher Informationsstrom oder nur Steuerung der Massen?</h2>
+										<p>Was wäre, wenn die meisten Nachrichten gar nicht primär informieren, sondern uns subtil und wiederholt in eine bestimmte Richtung lenken – und wie einfach es eigentlich sein könnte, sich davor zu schützen? Mehr zur Funktionsweise der Medien erfahren Sie im folgenden Artikel.</p>
+										<a href="Medienkontrolle.html" class="artikelknopf">Zum Artikel</a>
+									</article>
 
-									<h2>Medien – Nützlicher Informationsstrom oder nur Steuerung der Massen?</h2>
-									<p>01.02.2026</p>
-									<p>Was wäre, wenn die meisten Nachrichten gar nicht primär informieren, sondern uns subtil und wiederholt in eine bestimmte Richtung lenken – und wie einfach es eigentlich sein könnte, sich davor zu schützen?<br>
-									Mehr zu der Funktionsweise der Medien und was sie tun erfahren sie im folgenden Blog-Artikel. Viel Vergnügen beim lesen.</p>
-									<a href="Medienkontrolle.html" class="button">Hier geht`s zum Artikel</a>
-
-									<hr class="major" />
-
-									<h2>Nostr – Ein dezentrales Protokoll für freie Kommunikation</h2>
-									<p>Dezember 2025</p>
-									<p>Nostr („Notes and Other Stuff Transmitted by Relays“) ist ein offenes, dezentrales Protokoll für zensurresistente soziale Netzwerke. Es basiert nicht auf zentralen Servern oder Konzernen, sondern verteilt Beiträge über unabhängige Relays, die jeder betreiben kann. Dadurch gibt es keine einzelne Instanz, die Inhalte sperren, löschen oder mit Werbung versehen könnte – die Kommunikation bleibt resilient und nutzerkontrolliert.<br>
-									Mehr zur Funktionsweise, den Vorteilen und möglichen Herausforderungen erfährst du im ausführlichen Blog-Artikel.</p>
-									<a href="Nostr.html" class="button">Hier geht`s zum Artikel</a>
-
-									<hr class="major" />
-									
+									<article class="beitrag">
+										<p class="kennzeichen">Dezember 2025</p>
+										<h2>Nostr – Ein dezentrales Protokoll für freie Kommunikation</h2>
+										<p>Nostr („Notes and Other Stuff Transmitted by Relays“) ist ein offenes, dezentrales Protokoll für zensurresistente soziale Netzwerke. Es basiert nicht auf zentralen Servern oder Konzernen, sondern verteilt Beiträge über unabhängige Relays, die jeder betreiben kann. Dadurch gibt es keine einzelne Instanz, die Inhalte sperren, löschen oder mit Werbung versehen könnte. Mehr zur Funktionsweise, den Vorteilen und möglichen Herausforderungen steht im Artikel.</p>
+										<a href="Nostr.html" class="artikelknopf">Zum Artikel</a>
+									</article>
 								</section>
 
 						</div>
@@ -90,9 +146,6 @@
 				<!-- Sidebar -->
 					<div id="sidebar">
 				        <div class="inner">
-				            <!-- Search -->
-				           
-				            <!-- Menu -->
 				            <nav id="menu">
 				                <header class="major">
 				                    <h2>Menu</h2>
@@ -137,24 +190,69 @@
 				                    <li><a href="Dieses-Projekt-unterstützen.html">Dieses Projekt unterstützen</a></li>
 				                </ul>
 				            </nav>
-				            <!-- Section -->
-				            <!-- Footer -->
 				            <footer id="footer">
 				                <p class="copyright">&copy; GedankenwerkTV. All rights reserved. <a href=""></a> Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-								<p class="copyright">Kontakt: Gedankenwerktv@proton.me</p>   
+								<p class="copyright">Kontakt: Gedankenwerktv@proton.me</p>
 				            </footer>
 				        </div>
 				    </div>
 				</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
+			
+<script>
+(function () {
+    var banner = document.querySelector('.channel-banner');
+    var track = document.querySelector('.channel-track');
+    var original = track && track.querySelector('.channel-group');
+    if (!banner || !track || !original) return;
+
+    var animation;
+    var speed = 45;
+
+    function startMarquee() {
+        if (animation) animation.cancel();
+        track.querySelectorAll('.channel-group:not(:first-child)').forEach(function (node) {
+            node.remove();
+        });
+        var groupWidth = original.getBoundingClientRect().width;
+        if (!groupWidth) return;
+        while (track.scrollWidth < banner.clientWidth + groupWidth) {
+            var clone = original.cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            track.appendChild(clone);
+        }
+        animation = track.animate([
+            { transform: 'translate3d(0, 0, 0)' },
+            { transform: 'translate3d(-' + groupWidth + 'px, 0, 0)' }
+        ], {
+            duration: (groupWidth / speed) * 1000,
+            iterations: Infinity,
+            easing: 'linear'
+        });
+    }
+
+    function init() {
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(startMarquee);
+        else startMarquee();
+    }
+
+    if (document.readyState === 'complete') init();
+    else window.addEventListener('load', init, { once: true });
+
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(startMarquee, 150);
+    });
+})();
+</script>
+
+				<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/browser.min.js"></script>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 
 	</body>
-
 </html>
-

@@ -2294,7 +2294,100 @@ a {
 a:hover {
     color: #ffffff !important;
 }
+.channel-banner {
+	overflow: hidden;
+	width: 100%;
+	background: #0d0d0d;
+	border-bottom: 1px solid #CC9A52;
+	padding: 14px 0;
+}
 
+.channel-track {
+	display: flex;
+	width: max-content;
+	padding: 0 !important;
+	margin: 0 !important;
+	will-change: transform;
+}
 
+.channel-group {
+	display: flex;
+	flex-shrink: 0;
+}
 
+.channel-item {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0 40px;
+	padding: 0;
+	font-size: 1.2em;
+	font-weight: 600;
+	text-decoration: none;
+	border-bottom: none !important;
+	white-space: nowrap;
+	flex-shrink: 0;
+}
 
+.channel-item i {
+	font-size: 1.5em;
+	border: 0 !important;
+}
+
+.channel-item,
+.channel-item:hover,
+.channel-item i,
+.channel-item.youtube,
+.channel-item.youtube:hover,
+.channel-item.youtube i,
+.channel-item.tiktok,
+.channel-item.tiktok:hover,
+.channel-item.tiktok i,
+.channel-item.twitter,
+.channel-item.twitter:hover,
+.channel-item.twitter i,
+.channel-item.instagram,
+.channel-item.instagram:hover,
+.channel-item.instagram i,
+.channel-item.facebook,
+.channel-item.facebook:hover,
+.channel-item.facebook i {
+    color: #E8B923 !important;
+}
+
+.channel-item:hover,
+.channel-item:hover i {
+    color: #F0C84A !important;
+}
+#main,
+#main > .inner,
+.channel-banner {
+	min-width: 0;
+}
+#main > .inner,
+.channel-banner {
+	overflow-x: hidden;
+}
+.kopfzeile {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 1.25em;
+}
+.kopfzeile .projekt-link {
+	display: inline-block;
+	padding: 0.55em 1em;
+	background: #E8B923;
+	color: #1a1408 !important;
+	border: 0 !important;
+	border-bottom: 0 !important;
+	border-radius: 6px;
+	font-weight: 700;
+	text-decoration: none !important;
+	white-space: nowrap;
+	line-height: 1.3;
+}
+.kopfzeile .projekt-link:hover {
+	background: #f3d78a;
+	color: #1a1408 !important;
+}

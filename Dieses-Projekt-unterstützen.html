@@ -10,6 +10,170 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			.unterstuetzen h2,
+			.unterstuetzen h3 {
+				color: #E8B923 !important;
+			}
+			.unterstuetzen .lead {
+				max-width: 40em;
+				font-size: 1.15em;
+				margin-bottom: 0.4em;
+			}
+			.unterstuetzen .still {
+				max-width: 40em;
+				color: #c8c8c8 !important;
+				margin-bottom: 2em;
+			}
+			.hilfe {
+				background: #171717;
+				border: 1px solid rgba(232, 185, 35, 0.35);
+				border-radius: 8px;
+				padding: 1.5em 1.5em 1.35em;
+				margin: 0 0 1.4em 0;
+			}
+			.hilfe h3 {
+				margin: 0 0 0.35em 0;
+				font-size: 1.35em;
+			}
+			.hilfe .kennzeichen {
+				display: inline-block;
+				margin: 0 0 0.7em 0;
+				color: #CC9A52 !important;
+				font-size: 0.78em;
+				letter-spacing: 0.08em;
+				text-transform: uppercase;
+			}
+			.hilfe p:last-child {
+				margin-bottom: 0;
+			}
+			.betrage {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.7em;
+				margin: 1.1em 0 0.4em 0;
+			}
+			.betrag,
+			.hauptknopf,
+			.nebenknopf,
+			.kopieren,
+			.kanal {
+				border-bottom: 0 !important;
+				text-decoration: none !important;
+				border-radius: 6px;
+				font-weight: 600;
+				line-height: 1.3;
+			}
+			.betrag {
+				display: inline-flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				min-width: 7.2em;
+				padding: 0.75em 1em;
+				border: 1px solid #E8B923 !important;
+				background: transparent;
+				color: #E8B923 !important;
+			}
+			.betrag strong {
+				color: #E8B923 !important;
+				font-size: 1.25em;
+			}
+			.betrag span {
+				color: #d7d7d7 !important;
+				font-size: 0.78em;
+				font-weight: 400;
+			}
+			.betrag:hover,
+			.betrag:hover strong,
+			.betrag:hover span {
+				background: #E8B923;
+				color: #1a1408 !important;
+			}
+			.hauptknopf {
+				display: inline-block;
+				margin-top: 0.9em;
+				padding: 0.85em 1.4em;
+				background: #E8B923;
+				color: #1a1408 !important;
+				border: 0 !important;
+			}
+			.hauptknopf:hover {
+				background: #f3d78a;
+				color: #1a1408 !important;
+			}
+			.nebenknopf,
+			.kopieren {
+				display: inline-block;
+				padding: 0.55em 0.9em;
+				background: transparent;
+				border: 1px solid #E8B923 !important;
+				color: #E8B923 !important;
+				cursor: pointer;
+				font-family: inherit;
+				font-size: 0.95em;
+			}
+			.nebenknopf:hover,
+			.kopieren:hover {
+				background: #E8B923;
+				color: #1a1408 !important;
+			}
+			.adresse {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 0.7em;
+				margin: 0.45em 0 0.9em 0;
+				padding: 0.65em 0.75em;
+				background: #0d0d0d;
+				border-radius: 6px;
+			}
+			.adresse code {
+				flex: 1 1 16em;
+				margin: 0;
+				padding: 0;
+				border: 0;
+				background: transparent;
+				color: #f3ead7 !important;
+				font-size: 0.92em;
+				word-break: break-all;
+			}
+			.kanaele {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.6em;
+				margin-top: 0.8em;
+			}
+			.kanal {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.45em;
+				padding: 0.55em 0.85em;
+				border: 1px solid rgba(232, 185, 35, 0.55) !important;
+				color: #f3ead7 !important;
+			}
+			.kanal:hover {
+				border-color: #E8B923 !important;
+				color: #E8B923 !important;
+			}
+			.codezeile {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 0.8em;
+				margin: 0.8em 0 0 0;
+			}
+			.codezeile strong {
+				font-family: "Courier New", monospace;
+				font-size: 1.45em;
+				letter-spacing: 0.12em;
+				color: #E8B923 !important;
+			}
+			.danke {
+				margin-top: 0.4em;
+				color: #d7d7d7 !important;
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -22,50 +186,96 @@
 
 							<!-- Header -->
 								<header id="header">
-									<a href="Dieses-Projekt-unterstützen.html" class="logo"><strong>GedankenwerkTV/Dieses Projekt unterstützen</strong></a>
-									<ul class="icons">
-										<li><a href="https://x.com/Gedankenwerktv" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="https://www.facebook.com/share/1BKo78M2Ra/" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="https://www.tiktok.com/@gedankenwerktv?_r=1&_t=ZN-95VeKI4lvqI" class="icon brands fa-tiktok"><span class="label">TikTok</span></a></li>
-										<li><a href="https://www.instagram.com/gedankenwerktv?igsh=Zmd1amFrZmpwYjQ4" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="https://www.youtube.com/@GedankenwerkTV" class="icon brands fa-youtube"><span class="label">Youtube</span></a></li>
-									</ul>
-								</header>
+	<div class="kopfzeile">
+		<a href="index.html" class="logo"><strong>GedankenwerkTV/Dieses Projekt unterstützen</strong></a>		
+	</div>
+</header>
+<!-- Laufendes Kanal-Banner -->
+<div class="channel-banner">
+	<div class="channel-track">
+		<div class="channel-group">
+			<a href="https://www.youtube.com/@GedankenwerkTV" target="_blank" class="channel-item youtube"><i class="icon brands fa-youtube"></i> YouTube</a>
+			<a href="https://www.tiktok.com/@gedankenwerktv" target="_blank" class="channel-item tiktok"><i class="icon brands fa-tiktok"></i> TikTok</a>
+			<a href="https://x.com/Gedankenwerktv" target="_blank" class="channel-item twitter"><i class="icon brands fa-twitter"></i> X</a>
+			<a href="https://www.instagram.com/gedankenwerktv" target="_blank" class="channel-item instagram"><i class="icon brands fa-instagram"></i> Instagram</a>
+			<a href="https://www.facebook.com/share/1BKo78M2Ra/" target="_blank" class="channel-item facebook"><i class="icon brands fa-facebook-f"></i> Facebook</a>
+		</div>
+	</div>
+</div>
+
 
 							<!-- Content -->
-								<section>
+								<section class="unterstuetzen">
 									<header class="main">
-										<h2>Helfen Sie dabei mit, dieses großartige Projekt zu unterstützen</h2>
+										<h2>Damit das hier frei bleibt.</h2>
 									</header>
+									<p class="lead">Wir betreiben GedankenwerkTV unabhängig. Recherche, Schnitt, die Seiten.</p>
+									<p class="still">Ein Teil kommt aus Werbung und einzelnen digitalen Produkten. Der Rest ist freiwillig. Davon hängt ab, wie viel wir in Ruhe zu Ende bringen können, ohne an Sponsoren gebunden zu sein.</p>
 
-									<hr class="major" />
+									<div class="hilfe">
+										<p class="kennzeichen">Spende</p>
+										<h3>Direkt helfen</h3>
+										<p>Dein Beitrag bezahlt Zeit. Zeit, Quellen zu prüfen und den Schnitt fertig zu machen. Jede Hilfe trägt das ganze Angebot, nicht nur einen einzelnen Kanal.</p>
+										<div class="betrage">
+											<a class="betrag" href="https://paypal.me/GedankenwerkTV/5"><strong>5 €.</strong><span></span></a>
+											<a class="betrag" href="https://paypal.me/GedankenwerkTV/15"><strong>15 €.</strong><span></span></a>
+											<a class="betrag" href="https://paypal.me/GedankenwerkTV/40"><strong>40 €.</strong><span></span></a>
+										</div>
+										<a class="hauptknopf" href="https://paypal.me/GedankenwerkTV">Anderen Betrag über PayPal wählen</a>
+										<p class="still" style="margin: 1.3em 0 0.6em 0;">Lieber Bitcoin oder ein Token? Adresse kopieren und in dein Wallet einfügen.</p>
 
-									<h3>GedankenwerkTV ist bestrebt, möglichst umfangreiches Wissen, Unterhaltung, Informationen und Bildung weitestgehend frei zugänglich zu machen. Damit dieses Angebot auch künftig in diesem Umfang erhalten bleiben und ausgeweitet werden kann, ist GedankenwerkTV neben Werbeeinnahmen und dem Verkauf einzelner digitaler Produkte auch auf Ihre Unterstützung angewiesen. Aus diesem Grund wurden verschiedene und unkomplizierte Möglichkeiten geschaffen, um es Ihnen so angenehm wie möglich zu machen und mit denen Sie helfen können.<br>
-									<h3>Vielen Dank für Ihre Wertschätzung.</h3>
-									<h3>Hinweis: Mit einer Spende oder einer anderen Form von Hilfe unterstützen sie immer dieses gesamte Projekt und nicht einfach nur ihren Lieblingsartikel oder Ihren Lieblingskanal.</h3>	
-								</section>	
+										<p style="margin-bottom: 0.2em;"><strong>Bitcoin</strong></p>
+										<div class="adresse">
+											<code>bc1qyalj4jkc8gp5eyfsx6k42v0yhyadc430wsj2l8</code>
+											<button type="button" class="kopieren" data-kopieren="bc1qyalj4jkc8gp5eyfsx6k42v0yhyadc430wsj2l8">Kopieren</button>
+										</div>
 
-							        <hr class="major" />						        	
-									<h4>Liken, teilen, Kommentieren und abonnieren.</br>
-									<h4>Eines der wichtigsten Unterstützungen die Sie leisten können ist ihre Lieblingskanäle und Artikel zu verbreiten, zu kommentieren und zu liken, damit dieses Projekt auch möglichst viele Menschen erreichen kann.<br><br><br>
-									<h4>Coinfinity-App</h4>
-									<h4>Entdecken Sie die Coinfinity-App für ihre Bitcoinkäufe – den regulierten Bitcoin-Händler aus Österreich für ein einfaches, transparentes kaufen, verkaufen und sparen 24/7, zum jeweils aktuellen Kurs. Der Vorteil ist Coinfinity überweist nicht nur ihre Bitcoins direkt auf ihr eigenes Wallet, also keine Fremdverwahrung, sondern sie kaufen auch direkt zum aktuellen Kurs. Und mit dem Empfehlungscode sparen sie noch dazu 21 % auf die Servicegebühr für die ersten 6 Monate und unterstützen im gleichen Atemzug damit GedankenwerkTV.</h4>
-									<h4>Den Empfehlungscode einfach beim anmelden angeben und fertig: BR9HNLZJ<br><br><br>
-									<h4>TradingView<br>
-									<h4>Entdecken Sie TradingView – die führende Plattform für Charts, technische Analysen und die Trading-Community! über den folgenden Link erhalte ich eine Provision, ohne das sie Nachteile haben, wenn Sie über diesen Link ein bezahltes Abo abschließen – Sie bekommen dabei eine 90 Tage Zeit, um sich zu entscheiden ob sie ein Abo in Anspruch nehmen möchten.</h4>
-									<a href="https://de.tradingview.com/?aff_id=147397" class="button">Tradingview</a><br><br><br>
-									<h4>Pay Pal<br>
-									<h4>Machen sie es sich einfach und nutzen sie bequem Pay Pal:</h4>
-									<a href="https://paypal.me/GedankenwerkTV" class="button">paypal.me/GedankenwerkTV</a><br><br><br>
-									<h4>Bitcoin, Kryptowährungen und Tokens<br>
-									<h4>Bitcoin Spendenlink:</h4>
-									<h4>→ bc1qyalj4jkc8gp5eyfsx6k42v0yhyadc430wsj2l8 ← Kopieren<br><br><br>
-									<h4>Solana Spendenlink: (SOL + alle Solana-Memecoins & Tokens): SOL, BONK, WIF, POPCAT, neue Pump.fun Coins, USDC auf Solana, etc.</h4>
-									<h4>→ ULxWk3smuQJvTRsRHQqocyozYVyocH2CZdYLDvE6ji  ← Kopieren<br><br><br>
-									<h4>Ethereum / Base / Polygon Spendenlink: (ETH + alle EVM-Memecoins): ETH, PEPE, SHIB, BRETT, FLOKI, alle ERC-20 Memecoins, USDC auf Ethereum/Base/etc.</h4>
-									<h4>→ 0x77b3Dd7Ad2c032b61F81C6c7d932b615D696e46f  ← Kopieren<br><br><br>
-									<h4></h4>	
+										<p style="margin-bottom: 0.2em;"><strong>Solana</strong></p>
+										<p class="still" style="margin-bottom: 0.35em;">SOL, Token und USDC auf Solana.</p>
+										<div class="adresse">
+											<code>ULxWk3smuQJvTRsRHQqocyozYVyocH2CZdYLDvE6ji</code>
+											<button type="button" class="kopieren" data-kopieren="ULxWk3smuQJvTRsRHQqocyozYVyocH2CZdYLDvE6ji">Kopieren</button>
+										</div>
 
+										<p style="margin-bottom: 0.2em;"><strong>Ethereum, Base, Polygon</strong></p>
+										<p class="still" style="margin-bottom: 0.35em;">ETH, Token und USDC auf diesen Netzen.</p>
+										<div class="adresse">
+											<code>0x77b3Dd7Ad2c032b61F81C6c7d932b615D696e46f</code>
+											<button type="button" class="kopieren" data-kopieren="0x77b3Dd7Ad2c032b61F81C6c7d932b615D696e46f">Kopieren</button>
+										</div>
+									</div>
+
+									<div class="hilfe">
+										<p class="kennzeichen">Ohne Aufpreis</p>
+										<h3>Coinfinity</h3>
+										<p>Regulierter Bitcoin-Händler aus Österreich. Kauf und Verkauf zum aktuellen Kurs, Auszahlung auf dein eigenes Wallet, keine Fremdverwahrung. Mit dem Code sparst du in den ersten 6 Monaten 21 % Servicegebühr. Wir erhalten dafür eine Empfehlung.</p>
+										<div class="codezeile">
+											<strong>BR9HNLZJ</strong>
+											<button type="button" class="kopieren" data-kopieren="BR9HNLZJ">Code kopieren</button>
+										</div>
+									</div>
+
+									<div class="hilfe">
+										<p class="kennzeichen">Ohne Nachteil für dich</p>
+										<h3>TradingView</h3>
+										<p>Charts und technische Analyse. Wenn du über diesen Link ein bezahltes Abo abschließt, erhalten wir eine Provision. Du hast 90 Tage Zeit, dich zu entscheiden. Der Preis für dich bleibt derselbe.</p>
+										<p><a class="nebenknopf" href="https://de.tradingview.com/?aff_id=147397">Zu TradingView</a></p>
+									</div>
+
+									<div class="hilfe">
+										<p class="kennzeichen">Kostet nichts</p>
+										<h3>Teilen, kommentieren, abonnieren</h3>
+										<p>Jeder Like, jeder Kommentar und jedes Teilen ist Unterstützung. Es kostet dich nichts und hält die Beiträge sichtbar.</p>
+										<div class="kanaele">
+											<a class="kanal" href="https://www.youtube.com/@GedankenwerkTV"><i class="icon brands fa-youtube"></i> YouTube</a>
+											<a class="kanal" href="https://www.tiktok.com/@gedankenwerktv?_r=1&_t=ZN-95VeKI4lvqI"><i class="icon brands fa-tiktok"></i> TikTok</a>
+											<a class="kanal" href="https://x.com/Gedankenwerktv"><i class="icon brands fa-twitter"></i> X</a>
+											<a class="kanal" href="https://www.instagram.com/gedankenwerktv?igsh=Zmd1amFrZmpwYjQ4"><i class="icon brands fa-instagram"></i> Instagram</a>
+											<a class="kanal" href="https://www.facebook.com/share/1BKo78M2Ra/"><i class="icon brands fa-facebook-f"></i> Facebook</a>
+										</div>
+									</div>
+
+									<p class="danke">Danke. Jede Hilfe trägt das ganze Angebot.</p>
 								</section>
 
 						</div>
@@ -74,9 +284,6 @@
 				<!-- Sidebar -->
 					<div id="sidebar">
 				        <div class="inner">
-				            <!-- Search -->
-				           
-				            <!-- Menu -->
 				            <nav id="menu">
 				                <header class="major">
 				                    <h2>Menu</h2>
@@ -121,23 +328,94 @@
 				                    <li><a href="Dieses-Projekt-unterstützen.html">Dieses Projekt unterstützen</a></li>
 				                </ul>
 				            </nav>
-				            <!-- Section -->
-				            <!-- Footer -->
 				            <footer id="footer">
 				                <p class="copyright">&copy; GedankenwerkTV. All rights reserved. <a href=""></a> Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-								<p class="copyright">Kontakt: Gedankenwerktv@proton.me</p>   
+								<p class="copyright">Kontakt: Gedankenwerktv@proton.me</p>
 				            </footer>
 				        </div>
 				    </div>
 				</div>
 
 		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
+			
+<script>
+(function () {
+    var banner = document.querySelector('.channel-banner');
+    var track = document.querySelector('.channel-track');
+    var original = track && track.querySelector('.channel-group');
+    if (!banner || !track || !original) return;
+
+    var animation;
+    var speed = 45;
+
+    function startMarquee() {
+        if (animation) animation.cancel();
+        track.querySelectorAll('.channel-group:not(:first-child)').forEach(function (node) {
+            node.remove();
+        });
+        var groupWidth = original.getBoundingClientRect().width;
+        if (!groupWidth) return;
+        while (track.scrollWidth < banner.clientWidth + groupWidth) {
+            var clone = original.cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            track.appendChild(clone);
+        }
+        animation = track.animate([
+            { transform: 'translate3d(0, 0, 0)' },
+            { transform: 'translate3d(-' + groupWidth + 'px, 0, 0)' }
+        ], {
+            duration: (groupWidth / speed) * 1000,
+            iterations: Infinity,
+            easing: 'linear'
+        });
+    }
+
+    function init() {
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(startMarquee);
+        else startMarquee();
+    }
+
+    if (document.readyState === 'complete') init();
+    else window.addEventListener('load', init, { once: true });
+
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(startMarquee, 150);
+    });
+})();
+</script>
+
+				<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/browser.min.js"></script>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script>
+				document.querySelectorAll('.kopieren').forEach(function (knopf) {
+					knopf.addEventListener('click', function () {
+						var text = knopf.getAttribute('data-kopieren');
+						var ursprung = knopf.textContent;
+						function erledigt() {
+							knopf.textContent = 'Kopiert';
+							setTimeout(function () { knopf.textContent = ursprung; }, 1600);
+						}
+						function notfall() {
+							var feld = document.createElement('textarea');
+							feld.value = text;
+							document.body.appendChild(feld);
+							feld.select();
+							try { document.execCommand('copy'); erledigt(); } catch (e) {}
+							document.body.removeChild(feld);
+						}
+						if (navigator.clipboard && navigator.clipboard.writeText) {
+							navigator.clipboard.writeText(text).then(erledigt).catch(notfall);
+						} else {
+							notfall();
+						}
+					});
+				});
+			</script>
 
 	</body>
-
 </html>
