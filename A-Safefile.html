@@ -22,15 +22,24 @@
 
 							<!-- Header -->
 								<header id="header">
-									<a href="index.html" class="logo"><strong>GedankenwerkTV/White Paper</strong></a>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-snapchat-ghost"><span class="label">Snapchat</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-medium-m"><span class="label">Medium</span></a></li>
-									</ul>
-								</header>
+	<div class="kopfzeile">
+		<a href="index.html" class="logo"><strong>GedankenwerkTV/White Paper</strong></a>
+		<a href="Dieses-Projekt-unterstützen.html" class="projekt-link">Dieses Projekt unterstützen</a>
+	</div>
+</header>
+
+<!-- Laufendes Kanal-Banner -->
+<div class="channel-banner">
+	<div class="channel-track">
+		<div class="channel-group">
+			<a href="https://www.youtube.com/@GedankenwerkTV" target="_blank" class="channel-item youtube"><i class="icon brands fa-youtube"></i> YouTube</a>
+			<a href="https://www.tiktok.com/@gedankenwerktv" target="_blank" class="channel-item tiktok"><i class="icon brands fa-tiktok"></i> TikTok</a>
+			<a href="https://x.com/Gedankenwerktv" target="_blank" class="channel-item twitter"><i class="icon brands fa-twitter"></i> X</a>
+			<a href="https://www.instagram.com/gedankenwerktv" target="_blank" class="channel-item instagram"><i class="icon brands fa-instagram"></i> Instagram</a>
+			<a href="https://www.facebook.com/share/1BKo78M2Ra/" target="_blank" class="channel-item facebook"><i class="icon brands fa-facebook-f"></i> Facebook</a>
+		</div>
+	</div>
+</div>
 
 							<!-- Content -->
 								<section>
@@ -221,6 +230,59 @@ Kette, wobei jeder zusätzliche Zeitstempel die vorangegangenen bekräftigt.</p>
 				</div>
 
 		<!-- Scripts -->
+			<script>
+(function () {
+    var banner = document.querySelector('.channel-banner');
+    var track = document.querySelector('.channel-track');
+    var original = track && track.querySelector('.channel-group');
+    if (!banner || !track || !original) return;
+
+    var animation;
+    var speed = 45; // Pixel pro Sekunde
+
+    function startMarquee() {
+        if (animation) animation.cancel();
+
+        // Klone neu aufbauen, damit die Laufstrecke immer breit genug ist.
+        track.querySelectorAll('.channel-group:not(:first-child)').forEach(function (node) {
+            node.remove();
+        });
+
+        var groupWidth = original.getBoundingClientRect().width;
+        if (!groupWidth) return;
+
+        while (track.scrollWidth < banner.clientWidth + groupWidth) {
+            var clone = original.cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            track.appendChild(clone);
+        }
+
+        // Bewegung von rechts nach links – linear und endlos.
+        animation = track.animate([
+            { transform: 'translate3d(0, 0, 0)' },
+            { transform: 'translate3d(-' + groupWidth + 'px, 0, 0)' }
+        ], {
+            duration: (groupWidth / speed) * 1000,
+            iterations: Infinity,
+            easing: 'linear'
+        });
+    }
+
+    function init() {
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(startMarquee);
+        else startMarquee();
+    }
+
+    if (document.readyState === 'complete') init();
+    else window.addEventListener('load', init, { once: true });
+
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(startMarquee, 150);
+    });
+})();
+</script>
 			<script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/browser.min.js"></script>
 			<script src="assets/js/breakpoints.min.js"></script>

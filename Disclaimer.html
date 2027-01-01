@@ -11,51 +11,6 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 
-<style>
-.channel-banner {
-	overflow: hidden;
-	width: 100%;
-	background: #0d0d0d;
-	border-bottom: 1px solid #CC9A52;
-	padding: 14px 0;
-}
-.channel-track {
-	display: flex;
-	width: max-content;
-	animation: marquee 30s linear infinite;
-}
-.channel-group {
-	display: flex;
-	flex-shrink: 0;
-}
-.channel-item {
-	display: inline-flex;
-	align-items: center;
-	gap: 10px;
-	margin: 0 40px;
-	padding: 0;
-	font-size: 1.2em;
-	font-weight: 600;
-	text-decoration: none;
-	border-bottom: none !important;
-	white-space: nowrap;
-	flex-shrink: 0;
-	color: #E8B923 !important;
-}
-.channel-item i {
-	font-size: 1.5em;
-	border: 0 !important;
-	color: #E8B923 !important;
-}
-.channel-item:hover,
-.channel-item:hover i {
-	color: #F0C84A !important;
-}
-@keyframes marquee {
-	0% { transform: translateX(0); }
-	100% { transform: translateX(-50%); }
-}
-</style>
 
 	</head>
 	<body class="is-preload">
@@ -173,6 +128,59 @@
 
 		<!-- Scripts -->
 			
+<script>
+(function () {
+    var banner = document.querySelector('.channel-banner');
+    var track = document.querySelector('.channel-track');
+    var original = track && track.querySelector('.channel-group');
+    if (!banner || !track || !original) return;
+
+    var animation;
+    var speed = 45; // Pixel pro Sekunde
+
+    function startMarquee() {
+        if (animation) animation.cancel();
+
+        // Klone neu aufbauen, damit die Laufstrecke immer breit genug ist.
+        track.querySelectorAll('.channel-group:not(:first-child)').forEach(function (node) {
+            node.remove();
+        });
+
+        var groupWidth = original.getBoundingClientRect().width;
+        if (!groupWidth) return;
+
+        while (track.scrollWidth < banner.clientWidth + groupWidth) {
+            var clone = original.cloneNode(true);
+            clone.setAttribute('aria-hidden', 'true');
+            track.appendChild(clone);
+        }
+
+        // Bewegung von rechts nach links – linear und endlos.
+        animation = track.animate([
+            { transform: 'translate3d(0, 0, 0)' },
+            { transform: 'translate3d(-' + groupWidth + 'px, 0, 0)' }
+        ], {
+            duration: (groupWidth / speed) * 1000,
+            iterations: Infinity,
+            easing: 'linear'
+        });
+    }
+
+    function init() {
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(startMarquee);
+        else startMarquee();
+    }
+
+    if (document.readyState === 'complete') init();
+    else window.addEventListener('load', init, { once: true });
+
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(startMarquee, 150);
+    });
+})();
+</script>
 <script src="assets/js/jquery.min.js"></script>
 			<script src="assets/js/browser.min.js"></script>
 			<script src="assets/js/breakpoints.min.js"></script>
